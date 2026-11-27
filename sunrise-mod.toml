@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "A library for mod authors: Bedrock geo models and animations with Molang, animation controllers, and entity, block entity, item and armour renderers, plus a server-to-client animation trigger."
 authors = ["Gecko", "Xmilon"]
 license = "MIT"
+homepage = "https://github.com/Xmilon/sunrise-geckolib"
 credits = "Design by the GeckoLib authors (bernie-g, MIT); recreated for Sunrise from public formats"
 # A native mod: Rust in src/, compiled by `cargo sunrise-mod build` against the game build [native] pins, beside data/ and assets/.
 side = "both"
