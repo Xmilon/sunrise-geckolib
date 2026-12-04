@@ -3,3 +3,7 @@ description = "GeckoLib is an animation engine for mod authors. It loads Bedrock
 
 # Optional: choose up to eight categories from the Sunrise mod registry.
 categories = ["library"]
+
+[[screenshots]]
+path = "page/model.png"
+caption = "An original test model (hand-written geometry, animation and texture), drawn and animated by GeckoLib on a zombie in a small test mod"
