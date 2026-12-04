@@ -1,14 +1,15 @@
 id = "geckolib"
 name = "GeckoLib"
-version = "0.1.0"
-description = "A library for mod authors: Bedrock geo models and animations with Molang, animation controllers, and entity, block entity, item and armour renderers, plus a server-to-client animation trigger."
-authors = ["Gecko", "Xmilon"]
+version = "5.0.0"
+description = "GeckoLib is an animation engine for Minecraft mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation support, sound and particle keyframes, event keyframes, and more."
+authors = ["Tslat", "Zigy", "Witixin", "Gecko", "The Sunrise contributors", "Xmilon"]
 license = "MIT"
+license_url = "https://github.com/Xmilon/sunrise-geckolib/blob/main/LICENSE"
+credits = "GeckoLib by Tslat, Zigy, Witixin and Gecko (bernie-g), MIT; Sunrise port by the Sunrise contributors and Xmilon."
 homepage = "https://github.com/Xmilon/sunrise-geckolib"
-credits = "Design by the GeckoLib authors (bernie-g, MIT); recreated for Sunrise from public formats"
-# A native mod: Rust in src/, compiled by `cargo sunrise-mod build` against the game build [native] pins, beside data/ and assets/.
+issues = "https://github.com/Xmilon/sunrise-geckolib/issues"
 side = "both"
 
 [native]
 game = "26.3"
-sunrise = "ba1f24e4ad41246b558230aa665539dc768b1287"
+sunrise = "814d486a73389a36d02a4e5b1e04e43edd13a439"

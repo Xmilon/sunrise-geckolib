@@ -1,11 +1,6 @@
 GeckoLib for Sunrise
 
-This mod recreates the design of GeckoLib (https://github.com/bernie-g/geckolib, MIT licence,
-by bernie-g and contributors): geo models and animations driven by animation controllers,
-with entity, block, item and armour renderers. The idea, the names of its concepts and its
-public wiki are theirs.
-
-No GeckoLib source code, decompiled classes or jar contents were read or copied. This code is
-written from the public file formats only: the Bedrock geometry format (.geo.json, format
-versions 1.8 to 1.16+), the Bedrock / Blockbench animation format (.animation.json) and the
-basics of Molang.
+This is a Sunrise port of GeckoLib (https://github.com/bernie-g/geckolib, MIT licence) by
+Tslat, Zigy, Witixin, Gecko (bernie-g) and contributors, as built into the Sunrise engine
+(extras/libraries/geckolib in sunrise-org/sunrise) and now released as a standalone library mod.
+Sunrise port: The Sunrise contributors and Xmilon.
